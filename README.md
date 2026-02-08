@@ -1,5 +1,5 @@
-# 💫 About Me:
-👋 Hi, I'm a CSIT student at Nepathya College.<br><br>💻 Skills:<br>- HTML & CSS<br>- C and C++<br>- Data Structures & Algorithms (DSA)<br><br>🌱 Currently learning:<br>- Improving coding skills<br>- Web development concepts<br><br>🚀 Goal:<br>To become a better programmer and build real-world projects.
+#👋 I'm Anishma ✨
+ CSIT student at Nepathya College.<br><br>💻 Skills:<br>- HTML & CSS<br>- C and C++<br>- Data Structures & Algorithms (DSA)<br><br>🌱 Currently learning:<br>- Improving coding skills<br>- Web development concepts<br><br>🚀 Goal:<br>To become a better programmer and build real-world projects.
 
 
 # 💻 Tech Stack:
